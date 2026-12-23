@@ -1,0 +1,180 @@
+{
+  "tracks": [
+    {
+      "id": "engineering-analyst",
+      "name": "Engineering Analyst",
+      "dimensions": [
+        {
+          "id": "ai-fluency",
+          "name": "AI fluency"
+        },
+        {
+          "id": "abuse-practices",
+          "name": "Abuse Practices"
+        },
+        {
+          "id": "data-extraction-manipulation",
+          "name": "Data Extraction and Manipulation"
+        },
+        {
+          "id": "product-savviness",
+          "name": "Product Savviness"
+        },
+        {
+          "id": "security-engineering",
+          "name": "Security Engineering (Optional)"
+        },
+        {
+          "id": "statistical-analysis",
+          "name": "Statistical Analysis"
+        }
+      ]
+    },
+    {
+      "id": "data-engineer",
+      "name": "Data Engineer",
+      "dimensions": [
+        {
+          "id": "ai-fluency",
+          "name": "AI fluency"
+        },
+        {
+          "id": "core-technical-domain",
+          "name": "Core Technical Domain"
+        },
+        {
+          "id": "data-analysis",
+          "name": "Data Analysis"
+        },
+        {
+          "id": "information-gathering",
+          "name": "Information Gathering"
+        },
+        {
+          "id": "other-technical-domain",
+          "name": "Other Technical Domain"
+        },
+        {
+          "id": "project-management",
+          "name": "Project Management"
+        },
+        {
+          "id": "software-engineering",
+          "name": "Software Engineering"
+        }
+      ]
+    },
+    {
+      "id": "data-science-research",
+      "name": "Data Science Research",
+      "dimensions": [
+        {
+          "id": "applied-research",
+          "name": "Applied research specialization"
+        },
+        {
+          "id": "code-comprehension",
+          "name": "Code comprehension"
+        },
+        {
+          "id": "data-analysis-synthesis",
+          "name": "Data analysis and synthesis"
+        },
+        {
+          "id": "ds-programming",
+          "name": "Data science programming"
+        },
+        {
+          "id": "statistical-analysis",
+          "name": "Statistical analysis"
+        }
+      ]
+    },
+    {
+      "id": "data-analyst-business",
+      "name": "Data Analyst (Business)",
+      "dimensions": [
+        {
+          "id": "ai-fluency",
+          "name": "AI fluency"
+        },
+        {
+          "id": "business-acumen",
+          "name": "Business Acumen"
+        },
+        {
+          "id": "communication",
+          "name": "Communication"
+        },
+        {
+          "id": "data-analysis",
+          "name": "Data Analysis"
+        },
+        {
+          "id": "data-extraction",
+          "name": "Data Extraction"
+        }
+      ]
+    },
+    {
+      "id": "data-science-business",
+      "name": "Data Science (Business)",
+      "dimensions": [
+        {
+          "id": "ai-fluency",
+          "name": "AI fluency"
+        },
+        {
+          "id": "coding-programming",
+          "name": "Coding / Programming"
+        },
+        {
+          "id": "communication",
+          "name": "Communication"
+        },
+        {
+          "id": "data-analysis",
+          "name": "Data Analysis"
+        },
+        {
+          "id": "stakeholder-management",
+          "name": "Stakeholder Management"
+        },
+        {
+          "id": "statistics-ml",
+          "name": "Statistics / Machine Learning"
+        }
+      ]
+    },
+    {
+      "id": "marketing-research",
+      "name": "Marketing Research, Insights, and Analytics",
+      "dimensions": [
+        {
+          "id": "business-impact",
+          "name": "Considers Business Impact"
+        },
+        {
+          "id": "data-analysis-statistics",
+          "name": "Data Analysis/Statistics"
+        },
+        {
+          "id": "storytelling",
+          "name": "Deliver Effective Storytelling"
+        },
+        {
+          "id": "programming",
+          "name": "Programming"
+        },
+        {
+          "id": "stakeholder-partner-management",
+          "name": "Stakeholder/Partner Management"
+        },
+        {
+          "id": "user-campaign-insights",
+          "name": "Values User & Campaign Insights"
+        }
+      ]
+    }
+  ]
+}
